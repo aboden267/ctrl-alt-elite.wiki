@@ -1,10 +1,4 @@
-# Sprint 2 Documentation
-
-## Problem
-
-## Files Involved
-
-# Todo
+## Goals / Tasks
 
 ## Task Assignments
 
