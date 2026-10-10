@@ -1,12 +1,10 @@
 ## Goals / Tasks
 
-## Task Assignments
+## Testing / Coverage 
 
 ## Work Accomplished
 
 ## Individual Time Logs
-
-## Testing / Coverage
 
 ## Individual Reflections
 
