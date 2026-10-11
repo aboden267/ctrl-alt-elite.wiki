@@ -163,6 +163,59 @@ The test run generated Flutter coverage data in `coverage/lcov.info`.
 | 10/10/26 | 6 hr | Individual: Completed the Windows environment setup and identified missing platform-specific implementations. Began researching and preparing for iOS development. | **18 hr** |
 ## Individual Reflections
 
+### Aden
+
+**Connect**
+
+I would say a huge portion of this sprint was project management and documentation. Thankfully, during my time at BJU, I have worked a lot with documentation and large projects. This is the first project where I am a leader, and I had to really step up and take the lead, creating a 10-page document full of scope, tasks, logs, and other sections so our team could stay organized and know what to work on and what to do. I have learned new skills in project management, especially how to assign tasks and take things one step at a time because it can be overwhelming, especially with the scope of this project.
+
+**Inspect**
+
+I would like to think I effectively contributed to this project during the second sprint. Although I did not edit much code, I focused much more on the project management side and created a clear path for my team to be successful. I created a TODO section with nearly every single change that will be needed to complete this task. I think, to better apply course principles, we can focus on writing some tests during the next sprint, as we did a whole lot of recon, understanding, and scoping out during this one. One thing that surprised me was how much time this took. The sprint documentation alone took me over 10 hours in total to put together.
+
+**Adapt**
+
+To improve effectiveness, I would like to spend more time working with my teammates in person. Now that we have a written plan with defined tasks, we will be able to work much more efficiently. I would also say that we can check in with each other more often and see where everyone is at sooner. To help my teammates be more effective, I can check in on them and let them know when I make changes.
+
+### Yutian
+
+**Connect**
+
+During this sprint, I encountered several problems while setting up the Django development environment. I applied some knowledge from my previous programming classes, especially working with Python, databases, and debugging. My experience with Linux also helped me understand how to use WSL and fix problems in the development environment. Also, I connected this project with my experience of working in the Annex Office, which helped me to understand the structure of this project more quickly.
+
+**Inspect**
+
+I believe I made good progress during this sprint. I successfully set up the Django development environment and ran the Arts & Culture website locally. I also fixed several problems related to database connections, missing tables, and static files. After that, I started working on the Google Calendar visibility feature by adding public and private settings to calendars and events.
+
+However, I spent more time than expected setting up the environment and troubleshooting errors. I could have been more efficient if I had asked my teammates for help earlier instead of trying to figure out every problem myself.
+
+What surprised me most was how many different tools and configurations were needed to run the Django project. Even before starting the actual feature, I had to spend a lot of time making sure the development environment worked correctly.
+
+**Adapt**
+
+In the next sprint, I want to improve my effectiveness by reading the project documentation more carefully and understanding the code before making changes. I also want to communicate with my teammates more often when I encounter problems. Once we all get familiar with the structure of this project, I believe that we will work much more efficiently  than before.
+
+To help my team work more effectively, I can share what I learned about setting up Django and fixing common errors. I also want to test my code more carefully and make sure my changes work correctly before submitting them.
+
+### Bill
+
+**Connect**
+
+During this sprint, I encountered several problems and applied several software engineering principles from class. I learned a lot from the cps 210 class about CMake rules and such. After taking that class, I had a better understanding for C language and that helped me to debug the error occurred during compile time.
+
+Also, I learned how important it is to read the instructions carefully and understand the project as a whole before starting any work. This can help me avoid unnecessary problems and save time. For example, I spent a lot of time trying to run the Flutter application on Windows before realizing that the project was designed specifically for Android and iOS.
+
+**Inspect**
+
+I believe I have made some progress in this sprint. In this sprint, I successfully installed and set up the Flutter environment and successfully launched the application on Windows. However, I also spent a lot of time on the features that we are not likely interested in.
+
+I could apply course principles better if I asked other team members earlier. Instead of spending too much time trying to solve everything by myself, I should communicate with my teammates and learn from their experience.
+
+What surprised me is the complexity of this project. It requires a lot of time just to install all necessary dependencies to get the project to run.
+
+**Adapt**
+
+I could improve my effectiveness by carefully reading through the instructions and communicating with classmates early. I could help my teammates be more effective by mutual supervision and clear task distribution.
 ## Sprint Analysis
 
 ## Additional Documentation
