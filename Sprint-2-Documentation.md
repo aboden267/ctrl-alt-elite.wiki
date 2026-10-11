@@ -218,6 +218,17 @@ What surprised me is the complexity of this project. It requires a lot of time j
 I could improve my effectiveness by carefully reading through the instructions and communicating with classmates early. I could help my teammates be more effective by mutual supervision and clear task distribution.
 ## Sprint Analysis
 
+**Throughput:**  
+0 story points were completed during this sprint. Although progress was made on several tasks, none of the assigned tasks were fully completed by the end of the sprint. Much of this sprint was spent setting up development environments, understanding the project structure, troubleshooting issues, and planning the implementation of the calendar visibility feature.
+
+**Stability:**  
+0 bugs were introduced during this sprint. No completed feature changes were pushed during the sprint, so there are currently no introduced bugs to track.
+
+**Velocity Projection:**  
+We estimate that we will complete approximately **6 story points** during the next sprint. Now that the team has working development environments, a defined task list, and a better understanding of the project, we expect to spend significantly more time completing implementation tasks during the next sprint.
+
+**Corrections:**  
+Not applicable for this sprint. This was the first collective sprint for our team, so there was no previous sprint feedback from the professor to address.
 ## Additional Documentation
 - Detailed TODO
 - Problem / Feature Notes
