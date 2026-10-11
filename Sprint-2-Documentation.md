@@ -13,7 +13,7 @@
 ### Django
 
 **Coverage Report:**
-The existing Django Automated test suite was run using Covergae.py.
+The existing Django Automated test suite was run using Coverage.py.
 
 - 68 tests discovered
 - 68 tests passed
