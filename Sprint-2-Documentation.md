@@ -107,6 +107,41 @@ All 68 existing Django tests completed successfully in 0.644 seconds. The test r
    - Prepared supporting documentation for the team's feature work and sprint submission.
 ## Individual Time Logs
 
+### Aden Time Log
+
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| 9/29/26 | 1 hr 15 min | Class lecture |  |
+| 10/1/26 | 1 hr 15 min | Workday: Discussed and decided what our team should work on. Reviewed Django and Flutter files to become familiar with how calendar events are handled and which files are involved. |  |
+| 10/5/26 | 1 hr 15 min | Class lecture |  |
+| 10/8/26 | 3 hr | Workday/Individual: Created an initial task list for the selected feature, identified the main files involved, and began creating the team Sprint wiki/documentation. |  |
+| 10/9/26 | 6 hr | Individual: Continued structuring the Sprint documentation rough draft, expanded the task list into more detailed implementation steps, and assigned tasks to each team member. |  |
+| 10/10/26 | 5 hr | Individual: Created and organized the Sprint 2 repository and Wiki, transferred and cleaned up team documentation, set up the Django development environment, configured local environment settings and database migrations, successfully ran the Django application, ran the existing automated test suite, and generated the Django coverage report. | **17 hr 45 min** |
+
+### Yutian Time Log
+
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| 9/29/26 | 1 hr 15 min | Class lecture |  |
+| 10/1/26 | 1 hr 15 min | Workday: Discussed the calendar visibility feature with the team and reviewed the Django project. |  |
+| 10/3/26 | 4 hr | Individual: Set up the Django development environment using WSL, VS Code, and Docker. Installed the required Python packages. |  |
+| 10/6/26 | 1 hr 15 min | Class lecture |  |
+| 10/8/26 | 1 hr 15 min | Workday: Reviewed the document created by Aden and reviewed the provided instructions in Canvas. |  |
+| 10/9/26 | 2 hr | Individual: Fixed database connection problems and configured SQLite for local testing. |  |
+| 10/10/26 | 5 hr | Individual: Fixed missing images and CSS. Successfully ran the Arts & Culture website and tested the calendar with sample events. Also worked on Google Calendar visibility settings, added public/private fields, and updated the event import logic to preserve visibility settings. | **16 hr** |
+
+### Bill Time Log
+
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| 9/29/26 | 1 hr 15 min | Class lecture |  |
+| 10/1/26 | 1 hr 15 min | Workday: Reviewed code for Flutter development, became familiar with the file structure, selected a task from the TODO list, and began downloading the dependencies needed to build the project. |  |
+| 10/3/26 | 2 hr | Individual: Reviewed the first sprint and instructor feedback and began reviewing the instructions for the second sprint. |  |
+| 10/6/26 | 1 hr 15 min | Class lecture |  |
+| 10/8/26 | 1 hr 15 min | Workday: Began setting up the project environment and updated Visual Studio after the older version failed to build the project. |  |
+| 10/8/26 | 2 hr | Individual: Continued setting up the Windows-specific development environment and worked on getting the project to run. |  |
+| 10/9/26 | 3 hr | Individual: Debugged the project and investigated why the calendar was not displaying events. |  |
+| 10/10/26 | 6 hr | Individual: Completed the Windows environment setup and identified missing platform-specific implementations. Began researching and preparing for iOS development. | **18 hr** |
 ## Individual Reflections
 
 ## Sprint Analysis
