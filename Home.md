@@ -1,1 +1,11 @@
-Welcome to the ctrl-alt-elite wiki!
+# Ctrl Alt Elite Sprint Documentation
+
+This wiki contains sprint documentation for the Ctrl Alt Elite team.
+
+## Sprint Documentation
+
+- [[Sprint 2 Documentation]]
+
+## Additional Documentation
+
+- [[Additional Documentation]]
