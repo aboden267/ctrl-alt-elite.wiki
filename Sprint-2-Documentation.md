@@ -7,7 +7,7 @@
 | Allow admins to override event visibility | Bill | 4 | Briefly Looked At |
 | Filter private events from guests | Aden | 3 | Not Started |
 | Verify Flutter event behavior | Bill | 3 | In Progress |
-| Add tests | Aden, Yutian, Bill | 2 | Not Started |
+| Add tests | Aden, Yutian, Bill | 2 | In Progress |
 ## Testing / Coverage 
 
 ## Work Accomplished
