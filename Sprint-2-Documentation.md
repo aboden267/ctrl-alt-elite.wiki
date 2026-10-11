@@ -230,6 +230,5 @@ We estimate that we will complete approximately **6 story points** during the ne
 **Corrections:**  
 Not applicable for this sprint. This was the first collective sprint for our team, so there was no previous sprint feedback from the professor to address.
 ## Additional Documentation
-- Detailed TODO
-- Problem / Feature Notes
-- Files Involved
+
+See [[Additional Documentation]] for detailed planning notes, feature scope, files involved, and the full TODO.
