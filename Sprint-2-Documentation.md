@@ -8,12 +8,12 @@
 | Filter private events from guests | Aden | 3 | Not Started |
 | Verify Flutter event behavior | Bill | 3 | In Progress |
 | Add tests | Aden, Yutian, Bill | 2 | In Progress |
-## Testing / Coverage 
+## Testing / Coverage
 
 ### Django
 
-**Coverage Report:**
-The existing Django Automated test suite was run using Coverage.py.
+**Coverage Report:**  
+The existing Django automated test suite was run using Coverage.py.
 
 - 68 tests discovered
 - 68 tests passed
@@ -22,14 +22,33 @@ The existing Django Automated test suite was run using Coverage.py.
 - Total statements: 3,631
 - Missing statements: 1,398
 
-<img width="314" height="86" alt="image" src="https://github.com/user-attachments/assets/769219f7-50ae-4322-b9ba-ebe966f8ee89" />
-<img width="742" height="65" alt="image" src="https://github.com/user-attachments/assets/0fb5f6f8-7333-44dd-899f-b7c7a015b84b" />
+<img width="314" height="86" alt="Django coverage summary" src="https://github.com/user-attachments/assets/769219f7-50ae-4322-b9ba-ebe966f8ee89" />
 
-**Tests Added:**
+<img width="742" height="65" alt="Django test results" src="https://github.com/user-attachments/assets/0fb5f6f8-7333-44dd-899f-b7c7a015b84b" />
+
+**Tests Added:**  
 No new automated tests were added by our team during this sprint.
 
+**Test Results:**  
+All 68 existing Django tests completed successfully in 0.644 seconds with no failures or errors.
+
+### Flutter
+
 **Test Results:**
-All 68 existing Django tests completed successfully in 0.644 seconds. The test run completed with no failures or errors. 
+
+- 17 automated tests were run.
+- All 17 tests passed successfully.
+- 0 test failures occurred.
+- Total test time was approximately 1 minute and 14 seconds.
+
+The Flutter test suite was run using:
+
+`flutter test --coverage`
+
+<img width="1338" height="549" alt="Flutter test results" src="https://github.com/user-attachments/assets/e1f4613d-4308-49f0-91fe-e288b8ffdbb6" />
+
+**Coverage Report:**  
+The test run generated Flutter coverage data in `coverage/lcov.info`.
 ## Work Accomplished
 
 ### Bill
