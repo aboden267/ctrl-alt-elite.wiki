@@ -39,7 +39,7 @@ Yutian added calendar cache tests for:
 **Test Results:**  
 The focused `ApiPermissionTests` class completed successfully with 13 tests passing and 0 failures.
 
-The full Django test suite ran 97 tests but finished with 9 errors. The errors came from the newly added calendar view tests, which currently reference cache-related functions or attributes that are not present in `apps.event_calendar.views`.
+The full Django test suite ran 97 tests but finished with 9 errors. The errors came from the newly added calendar view tests. These tests had previously been run individually, but after later shared repository changes they now reference cache-related functions or attributes that are not present in `apps.event_calendar.views`.
 
 ### Flutter
 
