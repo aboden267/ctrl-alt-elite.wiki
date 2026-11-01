@@ -6,6 +6,8 @@ This wiki contains sprint documentation for the Ctrl Alt Elite team.
 
 - [[Sprint 2 Documentation]]
 
+- [[Sprint 3 Documentation]]
+
 ## Additional Documentation
 
 - [[Additional Documentation]]
