@@ -180,15 +180,15 @@ The Flutter test run generated coverage data.
 
 **Connect**
 
-TBD
+This sprint connected strongly to Software Engineering principles about testing and regression testing. I added legacy API tests before making changes so I could document the current behavior and have a baseline. I also used debugging skills from other classes when I traced the Django test issue back to broken migration references after the app-folder refactor.
 
 **Inspect**
 
-TBD
+I believe I contributed effectively by adding tests, running the Django test suite, troubleshooting shared repository issues, and maintaining the sprint documentation. One thing that surprised me is how quickly tests can become outdated when many people are changing code at the same time. It is important that everyone runs tests before pushing changes and fixes any tests their changes break, because otherwise I may end up spending a large amount of time rewriting tests that were previously working.
 
 **Adapt**
 
-TBD
+Next sprint, I want to continue running focused tests before and after changes and also run the full Django test suite whenever possible. I also think the team needs to be more consistent about maintaining tests when code changes. I can help by communicating when tests break and making sure issues are identified early instead of being left for someone else later.
 
 ### Yutian
 
