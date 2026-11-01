@@ -216,19 +216,19 @@ What surprised me is the complexity of this project. It requires a lot of time j
 **Adapt**
 
 I could improve my effectiveness by carefully reading through the instructions and communicating with classmates early. I could help my teammates be more effective by mutual supervision and clear task distribution.
+
 ## Sprint Analysis
 
-**Throughput:**  
-0 story points were completed during this sprint. Although progress was made on several tasks, none of the assigned tasks were fully completed by the end of the sprint. Much of this sprint was spent setting up development environments, understanding the project structure, troubleshooting issues, and planning the implementation of the calendar visibility feature.
+**Throughput:**\
+2 story points were completed during this sprint. Aden and Yutian each completed their portion of the testing task by adding and running new legacy/regression tests. Progress was also made on several other assigned tasks, but those feature tasks were not fully completed by the end of the sprint.
 
-**Stability:**  
-0 bugs were introduced during this sprint. No completed feature changes were pushed during the sprint, so there are currently no introduced bugs to track.
+**Stability:**\
+At least one shared regression issue was identified during this sprint. After changes to the project structure, the Django test suite began encountering migration and test-related errors that prevented some tests from running successfully. These issues were investigated and reported so they can be corrected before additional feature work continues.
 
-**Velocity Projection:**  
-We estimate that we will complete approximately **6 story points** during the next sprint. Now that the team has working development environments, a defined task list, and a better understanding of the project, we expect to spend significantly more time completing implementation tasks during the next sprint.
+**Velocity Projection:**\
+We estimate that we will complete approximately **6 story points** during the next sprint. The team now has stronger development environments, additional legacy tests, and a better understanding of the areas each member is responsible for. This should allow more time to be spent completing the actual calendar visibility functionality during the next sprint.
 
-**Corrections:**  
-Not applicable for this sprint. This was the first collective sprint for our team, so there was no previous sprint feedback from the professor to address.
-## Additional Documentation
+**Corrections:**\
+Based on feedback from the professor, we placed a greater emphasis on legacy/regression testing before modifying existing functionality. During this sprint, team members reviewed existing behavior and added tests before continuing feature changes. This gave us a better baseline for identifying regressions and reinforced the importance of running and maintaining tests as the shared codebase changes.
 
 See [[Additional Documentation]] for detailed planning notes, feature scope, files involved, and the full TODO.
