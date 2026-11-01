@@ -43,7 +43,18 @@ The full Django test suite ran 97 tests but finished with 9 errors. The errors c
 
 ### Flutter
 
-TBD
+**Test Results:**
+
+Bill ran the Flutter test suite during Sprint 3.
+
+**Coverage Report:**  
+The Flutter test run generated coverage data.
+
+- Line coverage: **11.7%**
+- Total lines: 1,953
+- Lines hit: 228
+
+<img width="1908" height="472" alt="image" src="https://github.com/user-attachments/assets/b9d44644-01c7-42bf-8808-004bae19989b" />
 
 ## Work Accomplished
 
