@@ -27,11 +27,12 @@ The goal is to:
 
 #### Django
 
-- `frontend/models/calendar_model.py`
-- `frontend/models/event_model.py`
-- `frontend/admin.py`
-- `frontend/management/commands/sync_google_calendars.py`
+- `apps/event_calendar/models.py`
+- `apps/core/admin.py`
+- `apps/event_calendar/management/commands/sync_google_calendars.py`
+- `apps/event_calendar/tests/test_calendar_view.py`
 - `api/views.py`
+- `api/tests.py`
 
 #### Flutter
 
@@ -45,7 +46,19 @@ The goal is to:
 
 ### Detailed TODO
 
-#### 1. Add Default Visibility to Each Google Calendar
+#### 1. Add Legacy/Regression Tests Before Modifying Existing Functionality
+
+**Tasks:**
+
+- Review existing tests for the functions being changed.
+- Add 1–2 legacy tests for each function/file being modified.
+- Confirm the focused tests pass before making changes.
+- Run the full Django test suite to establish a regression baseline.
+- Re-run the same tests after changes are made.
+
+---
+
+#### 2. Add Default Visibility to Each Google Calendar
 
 **Files:**
 - `frontend/models/calendar_model.py`
@@ -59,7 +72,7 @@ The goal is to:
 
 ---
 
-#### 2. Add Visibility to Each Event
+#### 3. Add Visibility to Each Event
 
 **File:**
 - `frontend/models/event_model.py`
@@ -71,7 +84,7 @@ The goal is to:
 
 ---
 
-#### 3. Allow Administrators to Override Event Visibility
+#### 4. Allow Administrators to Override Event Visibility
 
 **File:**
 - `frontend/admin.py`
@@ -83,7 +96,7 @@ The goal is to:
 
 ---
 
-#### 4. Filter Private Events from Guests
+#### 5. Filter Private Events from Guests
 
 **File:**
 - `api/views.py`
@@ -95,7 +108,7 @@ The goal is to:
 
 ---
 
-#### 5. Verify Flutter Event Behavior
+#### 6. Verify Flutter Event Behavior
 
 **Files:**
 - `lib/api/api_service.dart`
@@ -113,7 +126,7 @@ The goal is to:
 
 ---
 
-#### 6. Add Tests
+#### 7. Add Tests
 
 **Django / Flutter Tests:**
 - Main calendar event defaults to public.
