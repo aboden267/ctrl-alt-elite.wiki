@@ -230,7 +230,17 @@ I should also apply the principles from Modern Software Engineering by making sm
 
 ## Sprint Analysis
 
-TBD
+**Throughput:**\
+2 story points were completed during this sprint. Aden and Yutian each completed their portion of the testing task by adding and running new legacy/regression tests. Progress was also made on several other assigned tasks, but those feature tasks were not fully completed by the end of the sprint.
+
+**Stability:**\
+At least one shared regression issue was identified during this sprint. After changes to the project structure, the Django test suite began encountering migration and test-related errors that prevented some tests from running successfully. These issues were investigated and reported so they can be corrected before additional feature work continues.
+
+**Velocity Projection:**\
+We estimate that we will complete approximately **6 story points** during the next sprint. The team now has stronger development environments, additional legacy tests, and a better understanding of the areas each member is responsible for. This should allow more time to be spent completing the actual calendar visibility functionality during the next sprint.
+
+**Corrections:**\
+Based on feedback from the professor, we placed a greater emphasis on legacy/regression testing before modifying existing functionality. During this sprint, team members reviewed existing behavior and added tests before continuing feature changes. This gave us a better baseline for identifying regressions and reinforced the importance of running and maintaining tests as the shared codebase changes.
 
 ## Additional Documentation
 
