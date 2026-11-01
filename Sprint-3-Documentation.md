@@ -13,7 +13,33 @@
 
 ### Django
 
-TBD
+**Coverage Report:**  
+The Django automated test suite was run using Coverage.py.
+
+- 97 tests discovered
+- 97 tests ran
+- 9 errors
+- Overall code coverage: **67%**
+- Total statements: 4,013
+- Missing statements: 1,321
+
+<img width="280" height="68" alt="image" src="https://github.com/user-attachments/assets/70b09f65-6978-4735-9580-489668b16684" />
+<img width="616" height="31" alt="image" src="https://github.com/user-attachments/assets/8ccb803f-1811-4284-9e78-897a1c2e4817" />
+
+**Tests Added:**  
+New legacy/regression tests were added during Sprint 3.
+
+Aden added legacy tests for guest access to the API event list and event detail endpoints.
+
+Yutian added calendar cache tests for:
+- `test_cache_table_exists()`
+- `test_safe_cache_get()`
+- `test_safe_cache_set()`
+
+**Test Results:**  
+The focused `ApiPermissionTests` class completed successfully with 13 tests passing and 0 failures.
+
+The full Django test suite ran 97 tests but finished with 9 errors. The errors came from the newly added calendar view tests, which currently reference cache-related functions or attributes that are not present in `apps.event_calendar.views`.
 
 ### Flutter
 
