@@ -12,9 +12,36 @@
 ## Testing / Coverage
 
 ### Django
-                                                                                     
+
+**Coverage Report:**  
+The Django automated test suite was run using Coverage.py.
+
+- 180 tests discovered
+- 180 tests ran
+- 0 failures
+- 0 errors
+- Overall code coverage: **79%**
+- Total statements: 4,570
+- Missing statements: 941
 <img width="160" height="55" alt="image" src="https://github.com/user-attachments/assets/5a84effc-4749-448b-9508-b8de127c105c" />
 <img width="664" height="33" alt="image" src="https://github.com/user-attachments/assets/059b0634-973b-4405-b8b8-65082c5b94b8" />
+
+**Tests Added:**  
+New regression and feature tests were added during Sprint 4.
+
+Aden added tests for:
+- Django Admin event visibility controls
+- Guest event list filtering
+- Guest access to private event detail endpoints
+- Authenticated access to private events
+
+Yutian added tests for:
+- Public calendar events defaulting to public
+- Private calendar events defaulting to private
+- Manual visibility changes persisting after later synchronization
+
+**Test Results:**  
+The full Django test suite completed successfully with all 180 tests passing and 0 failures or errors.                                                                               
 
 ### Flutter
 
