@@ -45,6 +45,17 @@ The full Django test suite completed successfully with all 180 tests passing and
 
 ### Flutter
 
+**Test Results:**  
+Bill ran the Flutter tests during Sprint 4 and generated updated coverage data.
+
+**Coverage Report:**  
+The Flutter test run generated coverage data.
+
+- Line coverage: **38.5%**
+- Total lines: 410
+- Lines hit: 158
+<img width="1908" height="442" alt="image" src="https://github.com/user-attachments/assets/c73e14ae-080d-4903-9512-882d152f4075" />
+
 ## Work Accomplished
 
 ### Bill
