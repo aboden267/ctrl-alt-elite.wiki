@@ -12,6 +12,9 @@
 ## Testing / Coverage
 
 ### Django
+                                                                                     
+<img width="160" height="55" alt="image" src="https://github.com/user-attachments/assets/5a84effc-4749-448b-9508-b8de127c105c" />
+<img width="664" height="33" alt="image" src="https://github.com/user-attachments/assets/059b0634-973b-4405-b8b8-65082c5b94b8" />
 
 ### Flutter
 
