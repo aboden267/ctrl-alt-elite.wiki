@@ -10,6 +10,8 @@ This wiki contains sprint documentation for the Ctrl Alt Elite team.
 
 - [[Sprint 4 Documentation]]
 
+- [[Final Sprint Documentation]]
+
 ## Additional Documentation
 
 - [[Additional Documentation]]
