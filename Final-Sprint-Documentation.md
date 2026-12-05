@@ -1,5 +1,3 @@
-# Final Sprint (Sprint 5) — CTRL-Alt-Elite
-
 ## Goals / Tasks
 
 | Task | Assigned To | Story Points | Status |
@@ -10,7 +8,6 @@
 | Combine constants into shared apps/core/constants.py | Bill | 2 | Finished |
 | Add legacy/regression tests and verify functionality | Aden, Yutian, Bill | 3 (1 point per person) | Finished |
 | Integrate changes, run full Django tests and Ruff checks | Aden, Yutian, Bill | 2 | Finished |
-
 
 ## Testing / Coverage
 
@@ -126,47 +123,40 @@
 
 ### Aden Time Log
 
-| Date | Time | Activity / Task |
-|---|---|---|
-| 11/17 | 1 hr 15 minutes | In-class lecture |
-| 11/19 | 1 hr 15 minutes | In-class workday |
-| 11/21 | 1 hr 15 minutes | Spent time filling out the redemption and computing assignment. |
-| 12/1 | 1 hr 15 minutes | In-class lecture |
-| 12/3 | 3 hr 30 minutes | In-Class Workday + Individual Workday: Spent the in-class workday determining what needed to be accomplished for our final sprint. Outside of class, I reviewed the project folders to identify which files would need to be modified for the constants refactoring. I also created a new TODO list outlining the necessary steps and divided the work among team members by assigning each person specific folders and files. |
-| 12/4 | 4 hours | Individual Workday: Worked on refactoring the api/ and apps/core/ folders by moving hardcoded strings and configuration values into apps/core/constants.py. Updated the corresponding files to reference the new constants while preserving existing functionality. Added regression tests and ran the Django test suite and Ruff checks to verify that all changes worked correctly. |
-| 12/5 | 5 hours | Individual Workday: Pulled the latest changes from GitHub, including Bill's updated constants.py, and integrated them with my refactored files. Ran the Django test suite and Ruff checks to verify everything worked before pushing my changes to GitHub. I also completed the final sprint documentation, created the sprint chart, and recorded the final sprint video explaining our team's changes. |
-
-**Total Time Spent: 17 hours 30 minutes**
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| 11/17 | 1 hr 15 minutes | In-class lecture |  |
+| 11/19 | 1 hr 15 minutes | In-class workday |  |
+| 11/21 | 1 hr 15 minutes | Spent time filling out the redemption and computing assignment. |  |
+| 12/1 | 1 hr 15 minutes | In-class lecture |  |
+| 12/3 | 3 hr 30 minutes | In-Class Workday + Individual Workday: Spent the in-class workday determining what needed to be accomplished for our final sprint. Outside of class, I reviewed the project folders to identify which files would need to be modified for the constants refactoring. I also created a new TODO list outlining the necessary steps and divided the work among team members by assigning each person specific folders and files. |  |
+| 12/4 | 4 hours | Individual Workday: Worked on refactoring the api/ and apps/core/ folders by moving hardcoded strings and configuration values into apps/core/constants.py. Updated the corresponding files to reference the new constants while preserving existing functionality. Added regression tests and ran the Django test suite and Ruff checks to verify that all changes worked correctly. |  |
+| 12/5 | 5 hours | Individual Workday: Pulled the latest changes from GitHub, including Bill's updated constants.py, and integrated them with my refactored files. Ran the Django test suite and Ruff checks to verify everything worked before pushing my changes to GitHub. I also completed the final sprint documentation, created the sprint chart, and recorded the final sprint video explaining our team's changes. | **17 hr 30 min** |
 
 ### Yutian Time Log
 
-| Date | Time | Activity / Task |
-|---|---|---|
-| Nov 17 | 1 hr 15min | Class lecture |
-| Nov 21 | 2 hrs | Thanksgiving break: check is there anything wrong from Django repository since last sprint. |
-| Nov 22 | 3 hrs | Thanksgiving break: Test on the features for event_calendar, and check everything is working correctly |
-| Dec 1 | 1 hr 15min | Class Lecture |
-| Dec 3 | 1 hr 15min | Workday: Discussed the distribution of final sprint tasks. Assigned the team auditor (Aden). Began working on the remaining tasks. |
-| Dec 4 | 3 hr | Individual workday:  Extract constants from Classes and User (apps/classes/, apps/user/) |
-| Dec 5 | 4 hr | Workday: work with other teammates, final wrap up of our final sprint document. Push all the changes to the repository. |
-
-**Total Time Spent: 15 hours 45 minutes**
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| Nov 17 | 1 hr 15min | Class lecture |  |
+| Nov 21 | 2 hrs | Thanksgiving break: check is there anything wrong from Django repository since last sprint. |  |
+| Nov 22 | 3 hrs | Thanksgiving break: Test on the features for event_calendar, and check everything is working correctly |  |
+| Dec 1 | 1 hr 15min | Class Lecture |  |
+| Dec 3 | 1 hr 15min | Workday: Discussed the distribution of final sprint tasks. Assigned the team auditor (Aden). Began working on the remaining tasks. |  |
+| Dec 4 | 3 hr | Individual workday:  Extract constants from Classes and User (apps/classes/, apps/user/) |  |
+| Dec 5 | 4 hr | Workday: work with other teammates, final wrap up of our final sprint document. Push all the changes to the repository. | **15 hr 45 min** |
 
 ### Bill Time Log
 
-| Date | Time | Activity / Task |
-|---|---|---|
-| Nov 17 | 1hr 15min | Class Lecture |
-| Nov 19 | 2hr 15min | Workday: Worked on refining the Flutter project tests. Make sure the test coverage is greater than expected. Started to work on the arts and culture Django repository. |
-| Nov 20 | 3hr | Continue yesterday's progress and began to review the code base for the repository. |
-| Dec 1 | 1hr 15min | Class Lecture |
-| Dec 3 | 2hr 15min | Workday: Discussed the rest of the final sprint distribution of tasks. Assigned the team auditor (Aden). Worked through the remaining tasks and began working on those tasks. |
-| Dec 4 | 2hr | Worked on extracting the string literals to constant on the assigned files: apps/event_calendar/ and apps/pamphlet/. Figure out what string literal should be extracted, and created a new file called constants.py in apps/core/. |
-| Dec 5 | 4hr | Final wrap up for the project. Making sure the tests all pass and app could be build successfully. Making necessary changes to the test suites. |
+| Date | Time | Activity / Task | Total Time Spent |
+|---|---:|---|---:|
+| Nov 17 | 1hr 15min | Class Lecture |  |
+| Nov 19 | 2hr 15min | Workday: Worked on refining the Flutter project tests. Make sure the test coverage is greater than expected. Started to work on the arts and culture Django repository. |  |
+| Nov 20 | 3hr | Continue yesterday's progress and began to review the code base for the repository. |  |
+| Dec 1 | 1hr 15min | Class Lecture |  |
+| Dec 3 | 2hr 15min | Workday: Discussed the rest of the final sprint distribution of tasks. Assigned the team auditor (Aden). Worked through the remaining tasks and began working on those tasks. |  |
+| Dec 4 | 2hr | Worked on extracting the string literals to constant on the assigned files: apps/event_calendar/ and apps/pamphlet/. Figure out what string literal should be extracted, and created a new file called constants.py in apps/core/. |  |
+| Dec 5 | 4hr | Final wrap up for the project. Making sure the tests all pass and app could be build successfully. Making necessary changes to the test suites. | **16 hr** |
 
-**Total Time Spent: 16 hours**
-
-**Team total for Sprint 5: 49 hours 15 minutes.**
 
 ## Individual Reflections
 
@@ -222,53 +212,48 @@ Since this is our final sprint, I can improve my effectiveness by better communi
 
 **Corrections:** Continued applying the professor’s feedback by adding regression tests, verifying functionality before and after refactoring, and improving coordination during integration.
 
-## Project Improvements
-
-- **Event privacy and access controls:** Added public/private visibility to Google Calendars and events, defaulted the Main Arts Calendar to public and Additional Events to private, enabled administrator overrides, and restricted guest access to private events.
-- **Calendar synchronization:** Updated event imports so new events inherit their calendar’s visibility while manual administrator changes are preserved during subsequent synchronization.
-- **Maintainability:** Consolidated duplicated hardcoded strings and configuration values into `apps/core/constants.py` and refactored the API, Core, Classes, User, Event Calendar, and Pamphlet applications to use shared constants.
-- **Regression testing:** Added Django tests for guest permissions, event visibility, calendar caching, and Firebase event topics; expanded Flutter tests for event retrieval and failure handling.
-- **Development and integration:** Established working local Django and Flutter development environments, ran the Flutter application on an Android emulator, resolved configuration and Git integration issues, and used Django tests and Ruff checks to validate changes.
-- **Team organization:** Improved task ownership, sprint documentation, code review, and coordination around shared files and GitHub changes.
-
 ## Sprint Velocity Chart
-
-The project notes provide confirmed completed-point totals for Sprint 4 and the Final Sprint, but not for Sprints 1–3. Missing figures are labeled **Not recorded** rather than counted as zero.
 
 | Sprint | Completed Story Points |
 |---|---:|
 | Sprint 1 | Not recorded |
-| Sprint 2 | Not recorded |
-| Sprint 3 | Not recorded |
+| Sprint 2 | 2 |
+| Sprint 3 | 2 |
 | Sprint 4 | 9 |
-| Sprint 5 (Final) | 16 |
+| Sprint 5 | 16 |
 
 ```mermaid
 xychart-beta
-    title "Confirmed Sprint Velocities"
-    x-axis ["Sprint 4", "Sprint 5"]
-    y-axis "Completed Story Points" 0 --> 18
-    bar [9, 16]
+    title "Sprint Velocity"
+    x-axis ["Sprint 2", "Sprint 3", "Sprint 4", "Sprint 5"]
+    y-axis "Story Points Completed" 0 --> 16
+    bar [2, 2, 9, 16]
 ```
 
-*This bar chart displays only the sprints with recorded throughput; it should be updated if the earlier sprint totals become available.*
+Sprint 1 consisted of a security review, and no completed story-point total was recorded. It is excluded from the chart rather than being represented as zero.
 
-## Total Project Time (All Available Sprint Logs)
+## Project Improvements
+
+- Added public and private event visibility, including calendar defaults and administrator overrides.
+- Restricted guest API access to public events while maintaining authenticated-user access to private events.
+- Updated Google Calendar synchronization to preserve manually changed event visibility.
+- Expanded Django regression testing for guest permissions, event visibility, calendar caching, and Firebase event topics, and improved Flutter event-loading tests.
+- Refactored hardcoded values across the Django applications into a shared `apps/core/constants.py` file for easier maintenance.
+- Improved development environments, Git integration, task coordination, and project documentation.
+
+## Total Time Spent for All Sprints
 
 | Sprint | Aden | Yutian | Bill | Team Total |
 |---|---:|---:|---:|---:|
-| Sprint 1 | Not available | Not available | Not available | Not available |
-| Sprint 2 | 12 hr 45 min | 16 hr | 18 hr | 46 hr 45 min |
+| Sprint 1 | Not recorded | Not recorded | Not recorded | Not recorded |
+| Sprint 2 | 17 hr 45 min | 16 hr | 18 hr | 51 hr 45 min |
 | Sprint 3 | 15 hr 30 min | 15 hr 45 min | 19 hr 30 min | 50 hr 45 min |
 | Sprint 4 | 15 hr 25 min | 15 hr | 15 hr 30 min | 45 hr 55 min |
-| Sprint 5 (Final) | 17 hr 30 min | 15 hr 45 min | 16 hr | 49 hr 15 min |
-| **Documented totals (Sprints 2–5)** | **61 hr 10 min** | **62 hr 30 min** | **69 hr** | **192 hr 40 min** |
+| Sprint 5 | 17 hr 30 min | 15 hr 45 min | 16 hr | 49 hr 15 min |
+| **Total (Sprints 2–5)** | **66 hr 10 min** | **62 hr 30 min** | **69 hr** | **197 hr 40 min** |
 
-**Note:** These figures were calculated from the individual time-log entries in the project notes. The supplied document does not contain Sprint 1 time logs, so 192 hours 40 minutes is the total for **Sprints 2–5**, not a confirmed five-sprint total. Some logged hours include lectures and class assignments, consistent with the original logs.
+Sprint 1 was submitted as an individual security review, and no time logs were provided for that sprint. The totals above include all documented hours from Sprints 2–5.
 
 ## Additional Documentation
 
-- [Project repository](https://github.com/bjucps420/artsAndCulturePython)
-- [Team GitHub project board](https://github.com/orgs/bjucps420/projects/62/views/1)
-- Final sprint video: *Add video link.*
-- Sprint chart and documentation: included on this page.
+See [[Additional Documentation]] for detailed planning notes, feature scope, files involved, and the full TODO.
