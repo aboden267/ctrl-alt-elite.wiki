@@ -11,7 +11,6 @@
 | Add legacy/regression tests and verify functionality | Aden, Yutian, Bill | 3 (1 point per person) | Finished |
 | Integrate changes, run full Django tests and Ruff checks | Aden, Yutian, Bill | 2 | Finished |
 
-**Total completed for Sprint 5: 16 story points.** The earlier event-visibility tasks shown elsewhere in the project notes were carried over from prior sprints and are not counted again in this total.
 
 ## Testing / Coverage
 
