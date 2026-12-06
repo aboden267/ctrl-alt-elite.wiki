@@ -11,13 +11,32 @@
 
 ## Testing / Coverage
 
+
 ### Django
 
-**Coverage Report:** To be added.
+**Coverage Report:**  
+The Django automated test suite was run using Coverage.py.
 
-**Tests Added:** To be added.
+- 213 tests discovered
+- 213 tests ran
+- 0 failures
+- 0 errors
+- Overall code coverage: **81%**
+- Total statements: 4,894
+- Missing statements: 919
 
-**Test Results:** To be added.
+**Tests Added:**  
+New regression tests were added during Sprint 5.
+
+Aden added tests for:
+- Missing or invalid guest API keys
+- Missing guest key renewal headers
+- Firebase event topic formatting
+
+Additional communication and notification regression tests were added by team members.
+
+**Test Results:**  
+The full Django test suite completed successfully with all 213 tests passing and 0 failures or errors.
 
 ### Flutter
 
