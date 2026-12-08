@@ -279,3 +279,7 @@ Sprint 1 consisted of a security review, and no completed story-point total was 
 | **Total (Sprints 2–5)** | **66 hr 10 min** | **62 hr 30 min** | **69 hr** | **197 hr 40 min** |
 
 Sprint 1 was submitted as an individual code review, and no time logs were provided for that sprint. The totals above include all documented hours from Sprints 2–5.
+
+## Additional Documentation
+
+See [[Additional Documentation]] for detailed planning notes, feature scope, files involved, and the full TODO.
