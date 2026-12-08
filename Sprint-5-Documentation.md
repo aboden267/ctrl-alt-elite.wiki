@@ -278,4 +278,4 @@ Sprint 1 consisted of a security review, and no completed story-point total was 
 | Sprint 5 | 17 hr 30 min | 15 hr 45 min | 16 hr | 49 hr 15 min |
 | **Total (Sprints 2–5)** | **66 hr 10 min** | **62 hr 30 min** | **69 hr** | **197 hr 40 min** |
 
-Sprint 1 was submitted as an individual security review, and no time logs were provided for that sprint. The totals above include all documented hours from Sprints 2–5.
+Sprint 1 was submitted as an individual code review, and no time logs were provided for that sprint. The totals above include all documented hours from Sprints 2–5.
