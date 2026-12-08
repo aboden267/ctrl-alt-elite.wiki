@@ -221,3 +221,7 @@ Based on this sprint, we estimate completing around 9 points again next sprint.
 
 **Corrections:**\
 Based on Professor’s previous feedback, we focused more heavily on legacy and regression testing before modifying existing functionality. We established a clean test baseline, added focused tests before making changes, and reran the full Django suite afterward.
+
+## Additional Documentation
+
+See [[Additional Documentation]] for detailed planning notes, feature scope, files involved, and the full TODO.
