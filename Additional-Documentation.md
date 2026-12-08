@@ -135,3 +135,74 @@ The goal is to:
 - Guests cannot directly access a private event detail endpoint.
 - Authenticated users can access private events if that is the intended behavior.
 - Administrator visibility overrides persist after a later Google Calendar sync.
+
+
+## Sprint 5
+
+### Problem / Feature Notes
+
+The current problem is that hardcoded strings and values are scattered throughout the Django project. This makes the code harder to maintain, especially when the same values are used in multiple files.
+
+The goal is to:
+
+- Move hardcoded values into a shared `apps/core/constants.py` file.
+- Update existing files to reference the shared constants.
+- Improve code readability and maintainability.
+- Ensure existing functionality is not changed.
+
+---
+
+### Files Involved
+
+#### Django
+
+- `api/`
+- `apps/core/`
+- `apps/classes/`
+- `apps/user/`
+- `apps/event_calendar/`
+- `apps/pamphlet/`
+
+---
+
+### Detailed TODO
+
+#### 1. Review Existing Code and Tests
+
+**Tasks:**
+
+- Review assigned folders and identify hardcoded values that should be moved.
+- Review existing tests before making changes.
+- Add legacy/regression tests where needed.
+- Run tests to establish a baseline.
+
+---
+
+#### 2. Extract Hardcoded Values into Constants
+
+**Tasks:**
+
+- Create temporary `constants.py` files containing the extracted values.
+- Update the corresponding files to reference the new constants.
+- Run focused tests to verify existing functionality.
+
+---
+
+#### 3. Combine Constants into One Shared File
+
+**Tasks:**
+
+- Combine all temporary constants into `apps/core/constants.py`.
+- Push the combined file to GitHub.
+- Pull the latest changes and verify that all imports reference the shared file.
+
+---
+
+#### 4. Integrate Changes and Verify Functionality
+
+**Tasks:**
+
+- Resolve any Git conflicts and push the updated files.
+- Run the full Django test suite.
+- Run Ruff linting and formatting checks.
+- Confirm no existing functionality was broken.
